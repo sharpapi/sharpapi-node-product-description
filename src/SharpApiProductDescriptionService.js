@@ -5,6 +5,15 @@ const { SharpApiCoreService, SharpApiJobTypeEnum } = require('@sharpapi/sharpapi
  */
 class SharpApiProductDescriptionService extends SharpApiCoreService {
   /**
+   * Creates a new SharpApiProductDescriptionService instance
+   * @param {string} apiKey - Your SharpAPI API key
+   * @param {string} [apiBaseUrl='https://sharpapi.com/api/v1'] - API base URL
+   */
+  constructor(apiKey, apiBaseUrl = 'https://sharpapi.com/api/v1') {
+    super(apiKey, apiBaseUrl, '@sharpapi/sharpapi-node-product-description/1.0.1');
+  }
+
+  /**
    * Generates a professional product description based on the provided product data.
    * Perfect for e-commerce platforms, product catalogs, and marketing materials.
    *
