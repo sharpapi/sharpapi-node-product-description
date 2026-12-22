@@ -1,4 +1,5 @@
-const { SharpApiCoreService, SharpApiJobTypeEnum } = require('@sharpapi/sharpapi-node-core');
+const { SharpApiCoreService } = require('@sharpapi/sharpapi-node-core');
+const { name, version } = require('../package.json');
 
 /**
  * Service for generating product descriptions using SharpAPI.com
@@ -10,7 +11,7 @@ class SharpApiProductDescriptionService extends SharpApiCoreService {
    * @param {string} [apiBaseUrl='https://sharpapi.com/api/v1'] - API base URL
    */
   constructor(apiKey, apiBaseUrl = 'https://sharpapi.com/api/v1') {
-    super(apiKey, apiBaseUrl, '@sharpapi/sharpapi-node-product-description/1.0.1');
+    super(apiKey, apiBaseUrl, `${name}/${version}`);
   }
 
   /**
@@ -31,7 +32,7 @@ class SharpApiProductDescriptionService extends SharpApiCoreService {
     if (voiceTone) data.voice_tone = voiceTone;
     if (context) data.context = context;
 
-    const response = await this.makeRequest('POST', SharpApiJobTypeEnum.ECOMMERCE_PRODUCT_DESCRIPTION.url, data);
+    const response = await this.makeRequest('POST', '/ecommerce/product_description', data);
     return this.parseStatusUrl(response);
   }
 }
