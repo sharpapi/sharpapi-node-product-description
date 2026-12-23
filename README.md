@@ -9,6 +9,8 @@
 
 **SharpAPI Product Description Generator** creates compelling, SEO-optimized product descriptions for e-commerce platforms. Automates content creation for product listings, improving conversion rates and reducing manual copywriting effort.
 
+Learn more about the [Product Description Generator API](https://sharpapi.com/en/catalog/ai/e-commerce/product-description-generator) on SharpAPI.com.
+
 ---
 
 ## 📋 Table of Contents
@@ -115,7 +117,7 @@ service.apiJobStatusPollingWait = 180; // Wait up to 3 minutes (seconds)
 // ... (implementation depends on specific service)
 ```
 
-For more examples, visit the [Product Page](https://sharpapi.com/en/catalog/ai/e-commerce).
+For more examples, visit the [Product Page](https://sharpapi.com/en/catalog/ai/e-commerce/product-description-generator).
 
 ---
 
@@ -142,7 +144,7 @@ API errors throw `SharpApiError` (from `@sharpapi/sharpapi-node-core`) with `sta
 
 For detailed API specifications, refer to:
 - [Postman Documentation](https://documenter.getpostman.com/view/31106842/2s9Ye8faUp)
-- [Product Page](https://sharpapi.com/en/catalog/ai/e-commerce)
+- [Product Page](https://sharpapi.com/en/catalog/ai/e-commerce/product-description-generator)
 
 ---
 
@@ -151,6 +153,12 @@ For detailed API specifications, refer to:
 - [@sharpapi/sharpapi-node-product-intro](https://www.npmjs.com/package/@sharpapi/sharpapi-node-product-intro)
 - [@sharpapi/sharpapi-node-product-categories](https://www.npmjs.com/package/@sharpapi/sharpapi-node-product-categories)
 - [@sharpapi/sharpapi-node-seo-tags](https://www.npmjs.com/package/@sharpapi/sharpapi-node-seo-tags)
+
+Related APIs on SharpAPI.com:
+
+- [Product Categorization API](https://sharpapi.com/en/catalog/ai/e-commerce/product-categorization)
+- [Product Review Sentiment Checker API](https://sharpapi.com/en/catalog/ai/e-commerce/product-review-sentiment-checker)
+- [SEO & Social Media Tags Generator API](https://sharpapi.com/en/catalog/ai/seo/seo-social-media-tags-generator)
 
 ---
 
